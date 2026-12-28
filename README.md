@@ -1,11 +1,20 @@
 # PerqRadar MCP Server (`perqradar-mcp`)
 
+[![perqradar-mcp MCP server](https://glama.ai/mcp/servers/qqgets/perqradar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qqgets/perqradar-mcp)
+
 Official read-only **Model Context Protocol (MCP)** server for [PerqRadar](https://perqradar.com) — letting AI coding and chat assistants search 6-lock verified official digital perks, AI/cloud credits, 9,980+ free developer tools, newest-first open-source AI models by GPU VRAM & commercial license, and curated GitHub AI agent skills.
 
 - **Zero API keys required** (public read-only endpoints only)
 - **Zero runtime npm dependencies** (pure Node.js >= 20 ESM; works over `stdio` or stateless `streamable-http`)
 - **Zero browser extensions, zero cashback pools, zero fake promo codes, zero refurbished goods**
 - **Read-only tool annotations** (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`)
+
+## Try Online on Glama
+
+Browse the official [PerqRadar MCP Server listing on Glama](https://glama.ai/mcp/servers/qqgets/perqradar-mcp) before installing to:
+
+- Browse all 7 verified tools, schemas, and automated quality/security scores
+- Test the server directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Quick Setup
 
