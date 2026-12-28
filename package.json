@@ -1,0 +1,52 @@
+{
+  "name": "perqradar-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.qqgets/perqradar-mcp",
+  "description": "Official read-only Model Context Protocol (MCP) server for PerqRadar — 6-lock verified AI/cloud credits, official promo codes, 9,980+ free developer tools, newest-first open-source AI models by GPU VRAM, and GitHub AI agent skills.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PerqRadar (Nova Strategy LLC)",
+  "homepage": "https://perqradar.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qqgets/perqradar-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qqgets/perqradar-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-models",
+    "ai-skills",
+    "developer-perks",
+    "cloud-credits",
+    "free-tools",
+    "promo-codes",
+    "perqradar"
+  ],
+  "bin": {
+    "perqradar-mcp": "./src/index.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "start:http": "node src/index.mjs --http",
+    "test": "node --test test/mcp.test.mjs",
+    "test:offline": "PERQRADAR_SKIP_LIVE_TESTS=1 node --test test/mcp.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  }
+}
